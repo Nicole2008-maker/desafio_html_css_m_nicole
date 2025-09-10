@@ -1,0 +1,133 @@
+* {
+    font-family:"Shadows Into Light", cursive;
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+    }
+
+
+:root {
+    --cor-lilas-escuro: #673AB7;
+    --cor-lilas-claro: #9575CD;
+    --cor-branca: #ffffff;
+    --cor--cinza: #a9a9a9;
+    --borda: 1px solid, var(--cor-lilas-claro);
+    --borda-arredondada: 2px;
+
+
+    --tamanho-fonte-lg: 20px;
+    --tamanho-fonte-md: 16px;
+    --tamanho-fonte-sm: 14px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Shadows Into Light", cursive;
+    color: #673AB7;
+}
+
+body {
+    background-color: var(--cor-lilas-claro);
+}
+
+h1 {
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+
+}
+
+.formulario-botao-azul {
+    background-color: var(--cor-lilas-escuro);
+    border-radius: var(--borda-arredondada);
+    border: none;
+    height: 35px;
+
+    color: var(--cor-branca);
+    font-size: var(--tamanho-fonte-sm);
+}
+
+.formulario-campos>input {
+    border: var(--borda);
+    height: 35px;
+    background-color: var(--cor-branca);
+
+    color: var(--cor-lilas-escuro);
+    font-size: var(--tamanho-fonte-sm);
+    border-radius: var(--borda-arredondada);
+}
+
+.formulario-campos>label {
+    font-size: var(--tamanho-fonte-sm);
+    color: var(--cor--cinza);
+    font-weight: 600;
+}
+
+.estilo-formulario{
+    background-color: var(--cor-branca);
+    border: var(--borda);
+    width: 100%;
+}
+
+#campo-file {
+    display: none;
+}
+
+#labell {
+    display: inline-block;
+    width: 200px;
+    color: var(--cor-lilas-claro);
+    background-color: var(--cor-branca);
+    text-align: center;
+    padding: 10px;
+}
+
+/* cabecalho */
+#cabecalho {
+    background-color: var(--cor-lilas-escuro);
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    border-bottom: var(--cor-lilas-escuro);
+}
+
+#cabecalho>nav {
+    width: 85%;
+    max-width: 900px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#Logo-mobile {
+    display: none;
+}
+
+.cabecalho-acoes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.cabecalho-acoes>a {
+    display: flex;
+    align-items: center;
+
+}
+
+@media only screen and (max-width: 500px) {
+    #Logo-mobile {
+        display: initial;
+    }
+
+    #logo-desktop {
+        display: none;
+    }
+}
+
+
